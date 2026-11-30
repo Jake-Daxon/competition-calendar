@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>云大竞赛日历</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg class="art-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="art-pin" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="#f7d8c2"/><path d="M16 25s-7-6-7-12a7 7 0 1 1 14 0c0 6-7 12-7 12Z" fill="#a33c29"/><circle cx="16" cy="13" r="2.5" fill="#fff4e6"/><path d="m25 5 2-2m0 6 3-1" stroke="#a33c29" stroke-width="1.4"/></symbol>
+    <symbol id="art-ticket" viewBox="0 0 32 32"><path d="M4 10 26 6l3 16-22 4-1-5c4-1 3-5-1-5Z" fill="#efb08d" stroke="#873826" stroke-width="1.2"/><path d="m17 9 2 14m2-12 4-1m-3 6 4-1" fill="none" stroke="#873826" stroke-width="1.4" stroke-dasharray="2 2"/></symbol>
+    <symbol id="art-paper" viewBox="0 0 32 32"><path d="m7 7 15-3 5 19-15 5Z" fill="#e4cce5"/><path d="M7 4h13l5 6v16H7Z" fill="#fff7e9" stroke="#514060" stroke-width="1.5"/><path d="M20 4v6h5M11 15h10m-10 5h7" fill="none" stroke="#514060" stroke-width="1.5"/></symbol>
+    <symbol id="art-flag" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#f6e4be"/><path d="M11 25V7l14 5-14 5" fill="#bd5136" stroke="#8c3929" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 25h13" stroke="#926a2d" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" href="/"><img src="/icon.svg" alt="" width="40" height="40"><span>云大竞赛日历<small>云南大学 · 本地竞赛计划</small></span></a>
+      <nav aria-label="日历导航" class="main-nav">
+        <button class="nav public-history-chip" id="public-history" type="button" hidden><svg class="mini-art" aria-hidden="true"><use href="#art-paper"></use></svg>历史检查变化记录</button>
+        <button class="nav active" data-view="calendar">日历</button>
+        <button class="nav" data-view="catalog">全部赛事 <span id="total"></span></button>
+        <button class="nav" data-view="updates" data-local-only>公告与待核实 <span id="unread" hidden></span></button>
+      </nav>
+      <span class="local-time">北京时间 <strong id="today-label">—</strong></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="load-error" class="warning" hidden></p>
+    <section id="calendar-view" aria-label="赛事日历">
+      <div class="intro calendar-intro">
+        <div class="hero-art" aria-hidden="true"><img src="/deadline-art.webp" alt="" width="1050" height="525"></div>
+        <div><span class="eyebrow" id="eyebrow">接下来的安排</span><h1 id="range-title">加载日历…</h1><p id="range-note">正在读取本地赛事。</p></div>
+        <div class="segmented" role="group" aria-label="日历模式">
+          <button data-mode="prep" aria-pressed="true">备赛月</button>
+          <button data-mode="month" aria-pressed="false">自然月</button>
+        </div>
+      </div>
+      <div class="coverage-banner" id="coverage-banner" hidden>
+        <div>
+          <strong id="coverage-title"></strong>
+          <strong class="public-contact" id="public-contact" hidden>若有新的创意请联系qq2163680532，可邮箱，采纳有偿！</strong>
+          <p id="coverage-summary" role="status" aria-atomic="true"></p>
+        </div>
+        <div class="coverage-actions" id="public-actions" hidden>
+          <button class="btn" id="public-update" type="button">查看更新</button>
+          <button class="btn" id="open-feedback" type="button">意见反馈</button>
+          <button class="btn calendar-editor-chip" id="edit-personal-calendar" type="button"><span aria-hidden="true">+</span>编辑日历</button>
+        </div>
+        <div class="coverage-actions" data-local-only>
+          <button class="btn" id="review-coverage">查看待核实</button>
+          <button class="btn" data-scan-history>更新日志</button>
+          <button class="btn primary" id="calendar-check-now">现在查公告</button>
+        </div>
+      </div>
+      <div class="calendar-surface">
+        <div class="toolbar">
+          <div class="paging" aria-label="日期导航">
+            <button class="icon-btn" id="previous" aria-label="上一段日期">‹</button>
+            <button class="btn" id="go-today">今天</button>
+            <button class="icon-btn" id="next" aria-label="下一段日期">›</button>
+          </div>
+          <div class="legend" aria-label="期限类型"><span><svg class="mini-art" aria-hidden="true"><use href="#art-ticket"></use></svg>最晚报名</span><span><svg class="mini-art" aria-hidden="true"><use href="#art-paper"></use></svg>最晚提交</span></div>
+          <button class="btn quiet-btn" id="add-event" data-local-only>＋ 记一个日期</button>
+        </div>
+        <div class="weekdays" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+        <div id="calendar" class="calendar"></div>
+      </div>
+      <p id="empty-range" class="empty-range" hidden><svg class="mini-art" aria-hidden="true"><use href="#art-flag"></use></svg>这段时间没有已确认的最后期限。</p>
+      <div class="calendar-index"><span id="calendar-coverage"></span><button class="btn" id="calendar-pending">看未定日期</button></div>
+      <div id="forecast-strip" class="forecast-strip" hidden></div>
+      <div class="timeline-heading"><svg class="mini-art" aria-hidden="true"><use href="#art-flag"></use></svg><h2 id="timeline-title">按日期看最后期限</h2></div>
+      <div id="timeline" aria-label="按日期排列的赛事"></div>
+    </section>
+    <section id="catalog-view" hidden aria-labelledby="catalog-title">
+      <div class="intro">
+        <div><span class="eyebrow">学校认定目录</span><h1 id="catalog-title">全部赛事</h1><p id="catalog-count"></p></div>
+        <button class="btn" id="catalog-add" data-local-only>＋ 记一个日期</button>
+      </div>
+      <div class="catalog-controls"><label for="search">查找赛事</label><input id="search" type="search" placeholder="输入赛名、简称、赛项或序号"><label class="check"><input type="checkbox" id="pending-only"> 只看未确认日期</label></div>
+      <div id="catalog-list"></div>
+    </section>
+    <section id="updates-view" hidden aria-labelledby="updates-title">
+      <div class="intro">
+        <div><span class="eyebrow">官方来源</span><h1 id="updates-title">公告与待核实</h1><p id="scan-status"></p></div>
+        <div class="coverage-actions">
+          <button class="btn" data-scan-history>更新日志</button>
+          <button class="btn primary" id="check-now">现在查公告</button>
+        </div>
+      </div>
+      <section id="source-status" aria-labelledby="source-title">
+        <h2 class="subheading" id="source-title">重点来源检查</h2>
+        <div id="critical-sources" class="notice-list"></div>
+      </section>
+      <div id="notices"></div>
+    </section>
+    <footer class="foot"><span>目录：学校认定本科生学科竞赛目录（2026 版）</span><span id="seed-date"></span></footer>
+  </main>
+  <dialog id="editor">
+    <form id="edit-form">
+      <div class="dialog-heading"><div><span class="eyebrow">本地日历</span><h2 id="edit-title">记一个日期</h2></div><button class="icon-btn" id="close-editor" type="button" aria-label="关闭">×</button></div>
+      <div class="form-grid">
+        <label class="wide new-only">赛事<select name="race" id="race-input" required></select></label>
+        <label>动作<input name="label" required maxlength="60" placeholder="例：校内报名截止"></label>
+        <input name="kind" type="hidden" value="deadline">
+        <label>日期<input name="date" type="date" required min="2020-01-01" max="2100-12-31"></label>
+        <label>时刻（可留空）<input name="time" placeholder="17:00 或 24:00" maxlength="5"></label>
+        <label class="wide new-only">官方原文链接<input name="url" type="url" required maxlength="1400" placeholder="https://…"></label>
+        <label class="new-only">届次<input name="edition" maxlength="60" placeholder="第几届或年份"></label>
+        <label class="new-only">赛道／组别<input name="track" maxlength="60"></label>
+        <label class="new-only">参赛资格<textarea name="eligibility" rows="2" maxlength="500"></textarea></label>
+        <label class="new-only">组队和导师<textarea name="team" rows="2" maxlength="500"></textarea></label>
+        <label class="wide new-only">材料及准备<textarea name="materials" rows="2" maxlength="1000"></textarea></label>
+        <label class="check wide"><input name="enrolled" type="checkbox"> 这个节点只提醒已经报名的人</label>
+      </div>
+      <p class="warning" id="edit-error" hidden></p>
+      <div class="dialog-actions"><button class="btn primary" type="submit">保存到日历</button></div>
+    </form>
+  </dialog>
+  <dialog id="scan-log-dialog" aria-labelledby="scan-log-title">
+    <div class="dialog-heading">
+      <h2 id="scan-log-title">更新日志</h2>
+      <button class="icon-btn" id="close-scan-log" type="button" aria-label="关闭更新日志" autofocus>×</button>
+    </div>
+    <div id="scan-log-content"></div>
+    <div class="dialog-actions">
+      <button class="btn" id="download-scan-log" hidden>下载这份日志</button>
+      <button class="btn" id="scan-log-history" data-scan-history hidden>查看历史</button>
+    </div>
+  </dialog>
+  <dialog id="feedback-dialog" aria-labelledby="feedback-title">
+    <form id="feedback-form">
+      <div class="dialog-heading">
+        <h2 id="feedback-title">意见反馈</h2>
+        <button class="icon-btn" id="close-feedback" type="button" aria-label="关闭意见反馈">×</button>
+      </div>
+      <div class="feedback-contact">
+        <p>可以发送邮箱信息给我，很多创意技术待实现。</p>
+        <p>收件人 <strong id="feedback-address">2163680532@qq.com</strong></p>
+        <div class="feedback-email-actions">
+          <a class="btn" href="https://mail.qq.com/" target="_blank" rel="noopener noreferrer">打开 QQ 邮箱</a>
+          <button class="btn" id="copy-feedback-address" type="button">复制收件人</button>
+          <a class="btn" href="mailto:2163680532@qq.com">用邮件应用写信</a>
+        </div>
+        <p id="feedback-copy-status" role="status" hidden></p>
+      </div>
+      <div id="feedback-fields">
+        <label class="feedback-field" for="feedback-message">你想告诉我们什么？</label>
+        <textarea id="feedback-message" name="message" rows="5" maxlength="500" required></textarea>
+      </div>
+      <p id="feedback-status" role="status" aria-live="polite" hidden></p>
+      <div class="dialog-actions"><button class="btn primary" id="submit-feedback" type="submit">发送反馈</button></div>
+    </form>
+  </dialog>
+  <dialog id="personal-editor" aria-labelledby="personal-editor-title">
+    <div class="dialog-heading personal-editor-header">
+      <div><h2 id="personal-editor-title">编辑日历</h2><p>个人日程保存在这个浏览器里。</p></div>
+      <button class="icon-btn" id="close-personal-editor" type="button" aria-label="关闭编辑日历">×</button>
+    </div>
+    <form id="personal-form">
+      <div class="form-grid">
+        <label class="wide">日程名称<input name="title" required maxlength="80" placeholder="例如：和队友讨论方案"></label>
+        <label>日期<input name="date" type="date" required min="2020-01-01" max="2100-12-31"></label>
+        <label>时间（北京时间）<input name="time" type="time"></label>
+        <label class="wide">备注（选填）<textarea name="notes" rows="3" maxlength="500"></textarea></label>
+      </div>
+      <p id="personal-error" class="warning" role="status" hidden></p>
+      <div class="dialog-actions personal-editor-actions">
+        <button class="btn" id="delete-personal-entry" type="button" hidden>删除日程</button>
+        <button class="btn" id="new-personal-entry" type="button" hidden>新建日程</button>
+        <button class="btn primary" type="submit">保存日程</button>
+      </div>
+    </form>
+    <section id="personal-entries" hidden>
+      <h3>我的日程</h3>
+      <ul id="personal-entry-list"></ul>
+    </section>
+  </dialog>
+  <div id="feedback" role="status" hidden></div>
+</body>
+</html>

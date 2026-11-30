@@ -1,0 +1,1445 @@
+[
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4366.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202607/t20260731_1445670.html",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国国际大学生创新大赛",
+    "id": 1,
+    "note": "校内链接仅覆盖国际项目，不能当作普通赛道报名通知。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.tiaozhanbei.net/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“挑战杯”全国大学生课外学术科技作品竞赛",
+    "id": 2,
+    "note": "已见其他高校启动校赛；云大本届申报时间待查，不套用外校日期。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.tiaozhanbei.net/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“挑战杯”中国大学生创业计划大赛",
+    "id": 3,
+    "note": "与课外学术科技作品竞赛分开跟踪；本轮未核实下一届云大日期。"
+  },
+  {
+    "status": "本届全国；校内待核",
+    "links": [
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A15/s7063/202610/t20261010_1453481.html",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生职业规划大赛",
+    "id": 4,
+    "note": "教育部已发第四届通知；云大具体截止与分赛道材料待核实。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4358.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "大学生新文科实践创新大赛",
+    "id": 5,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4388.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.gjcxcy.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生创新年会",
+    "id": 6,
+    "note": "第十九届为已立项项目推荐，核实项目身份和校内遴选资格。"
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "http://www.gcxl.edu.cn",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国大学生工程实践与创新能力大赛",
+    "id": 7,
+    "note": "第十届（2027）已有外校开始校内选拔，云大截止待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/3902.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国周培源大学生力学竞赛",
+    "id": 8,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4335.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.chinaccsis.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "iCAN大学生创新创业大赛",
+    "id": 9,
+    "note": ""
+  },
+  {
+    "status": "本届校内；作品日期冲突",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4382.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://cid.nju.edu.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生化学实验创新设计大赛",
+    "id": 10,
+    "note": "报名回执 2026-11-30；作品与评审年份冲突待更正。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4264.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "“学创杯”全国大学生创业综合模拟大赛",
+    "id": 11,
+    "note": ""
+  },
+  {
+    "status": "校内报名条目待核",
+    "links": [
+      {
+        "url": "https://sjjx.ynu.edu.cn/xkjs/XKJS/YNU/NoticeBulletin/Detail/e905140f-1739-42b9-934e-bb4a20ee32ae",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://icpc.global/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "ACM-ICPC国际大学生程序设计竞赛",
+    "id": 12,
+    "note": "云大首页出现跨年报名范围，但正文入口本轮返回 500；下列校内链接是 2025 选拔参考。"
+  },
+  {
+    "status": "本届校内；部分赛道",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea091d09-0736-421a-b07e-59dfa56d774b",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://culsc.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生生命科学竞赛",
+    "id": 13,
+    "note": "科学探究类 2027-01-15 报名截止；导师确认、缴费和材料另有节点；创新创业类单独核实。"
+  },
+  {
+    "status": "本届校内；本科组已截报",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4391.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.china-cssc.org/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生市场调查与分析大赛",
+    "id": 14,
+    "note": "本科组 10/31 已截止；知识赛到 11/20；不要把其他组 11/15 当本科组截止。"
+  },
+  {
+    "status": "本届校内；初赛临近",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea09080c-290b-461f-972a-fd9a28643c3f",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.cmathc.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生数学竞赛",
+    "id": 15,
+    "note": "11/14 09:00–11:30 初赛，仅已报名。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4355.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://mlp.fltrp.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛",
+    "id": 16,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4202.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生物理实验竞赛",
+    "id": 17,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.ti.com.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生电子设计竞赛",
+    "id": 18,
+    "note": ""
+  },
+  {
+    "status": "下届预告；校内待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4281.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.mcm.edu.cn/html_cn/node/8c1df8f7f3e75798296cde217f490db5.html",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生数学建模竞赛",
+    "id": 19,
+    "note": "2027 已发征题通知，未核实云大报名日期；2026 校内日期仅参考。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4181.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生工业设计大赛",
+    "id": 20,
+    "note": ""
+  },
+  {
+    "status": "本届校内已核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0b0211-122f-43bd-86f1-d4087b1f4441",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://energy.qibebt.ac.cn/eneco/contribution/index.html#/index",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生能源经济学术创意大赛",
+    "id": 21,
+    "note": "11/17–12/16 报名，2027-02-22–03-13 交全文。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4217.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.jienengjianpai.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生节能减排社会实践与科技竞赛",
+    "id": 22,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4215.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生金相技能大赛",
+    "id": 23,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4216.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国大学生机械工程创新创意大赛——材料热处理创新创业赛",
+    "id": 24,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4280.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生测绘学科创新创业智能大赛",
+    "id": 25,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4237.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生地质技能竞赛",
+    "id": 26,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4146.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生乡村国土空间价值提升规划设计大赛",
+    "id": 27,
+    "note": "已找到上一届昆明赛区；下一届另核。"
+  },
+  {
+    "status": "本届报名线索；正文待核",
+    "links": [
+      {
+        "url": "https://lilvbei.law.tsinghua.edu.cn/info/1031/1519.htm",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“理律杯”全国高校模拟法庭竞赛",
+    "id": 28,
+    "note": "有本届报名页面线索，正文未成功打开；校队提名与日期待核实。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4367.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "“科云杯”全国大学生财会职业能力大赛",
+    "id": 29,
+    "note": ""
+  },
+  {
+    "status": "本届全国；校内待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4155.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.3chuang.net/?appinstall=0",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生电子商务“创新、创意及创业”挑战赛",
+    "id": 30,
+    "note": "第十七届官网 11/01–2027-01-20 团队注册；云大本届校内审核待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4255.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生人力资源创新实践大赛（HRU大赛）",
+    "id": 31,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/e9040e0b-230c-458e-a515-1e3cb0048c86",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生物流设计大赛",
+    "id": 32,
+    "note": "2025 云大公告索引线索；新届待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4290.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国高等院校数智化企业经营沙盘大赛",
+    "id": 33,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4192.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国企业竞争模拟大赛",
+    "id": 34,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://bridge.chinese.cn/gushi2026/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“汉语桥”故事会—全球外国人汉语大会",
+    "id": 35,
+    "note": "2026 赛事专题线索；注意参赛身份条件，未核实下一届。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://iche.zju.edu.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生化工设计竞赛",
+    "id": 36,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://edu.cteic.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生化工实验大赛",
+    "id": 37,
+    "note": ""
+  },
+  {
+    "status": "公开来源未核实",
+    "links": [],
+    "name": "“西部之光”大学生暑期规划设计竞赛",
+    "id": 38,
+    "note": ""
+  },
+  {
+    "status": "公开来源未核实",
+    "links": [],
+    "name": "《中国建筑教育》“清润奖”大学生论文竞赛",
+    "id": 39,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4246.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生结构设计竞赛",
+    "id": 40,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4383.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "“福思特杯”全国大学生审计精英挑战赛",
+    "id": 41,
+    "note": ""
+  },
+  {
+    "status": "校内公告日期冲突",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4303.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.gonghangbei.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“工行杯”全国大学生金融科技创新大赛",
+    "id": 42,
+    "note": "2026 公告正文混入 2025 报名年份，不生成截止提醒。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4332.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://ssfkds.moocollege.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国本科院校税收风险管控案例大赛",
+    "id": 43,
+    "note": ""
+  },
+  {
+    "status": "公开来源未核实",
+    "links": [],
+    "name": "全国大学生发展经济学论文大赛",
+    "id": 44,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://se.xjtu.edu.cn/info/1043/3807.htm",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“中国软件杯”大学生软件设计大赛",
+    "id": 45,
+    "note": "找到第 15 届外校正式通知；仅作全国赛规则线索。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.ciscn.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生信息安全竞赛",
+    "id": 46,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/e904070e-1120-4b9f-bab5-87ba425424d9",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.isclab.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生信息安全与对抗技术竞赛",
+    "id": 47,
+    "note": "2025 云大公告索引线索；新届待核。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.aicomp.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全球校园人工智能算法精英大赛",
+    "id": 48,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4184.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.fwwb.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国大学生服务外包创新创业大赛",
+    "id": 49,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/e907040e-1231-4597-8432-6cffadcb8283",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国高校计算机大赛-大数据挑战赛",
+    "id": 50,
+    "note": "2025 云大通知；新届待核。"
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://developer.huawei.com/home/C4-AI",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国高校计算机大赛-人工智能创意赛",
+    "id": 51,
+    "note": "2026 官方平台；赛道和下一届日期另核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4200.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国高校计算机大赛-网络技术挑战赛",
+    "id": 52,
+    "note": ""
+  },
+  {
+    "status": "本届全国文件；校内待核",
+    "links": [
+      {
+        "url": "https://rcccaa.drct-caa.org.cn/image/file/20260313/1773370138100558.pdf",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国机器人大赛暨RoboCup机器人世界杯中国赛",
+    "id": 53,
+    "note": "组委会已发布 2026–2027 届赛事文件；按中国机器人大赛与 RoboCup 子赛区确认入口，云大日期待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4230.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.caairobot.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国机器人及人工智能大赛",
+    "id": 54,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4292.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://chinaus-maker.cscse.edu.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中美青年创客大赛",
+    "id": 55,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://competition.igem.org/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "国际基因工程机器大赛",
+    "id": 56,
+    "note": "官方赛事入口；云大招募与报名安排待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4199.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.cmathc.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生统计建模大赛",
+    "id": 57,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4221.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://contest.i21st.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“21世纪杯”全国英语演讲比赛",
+    "id": 58,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4368.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "“外教社杯”全国高校学生跨文化能力大赛",
+    "id": 59,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://yt.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=1db514df848b46acbcff76c2ee11140b.pdf",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生英语竞赛",
+    "id": 60,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4307.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中华经典诵写讲大赛",
+    "id": 61,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4205.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://opt.cas.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生光电设计竞赛",
+    "id": 62,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea03150a-251f-4de5-9fdf-0242e19442a4",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国大学生物理学术竞赛",
+    "id": 63,
+    "note": "校内公告链接来自官方索引，正文待复查。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4235.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.sun-ada.net/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生广告艺术大赛",
+    "id": 64,
+    "note": ""
+  },
+  {
+    "status": "公开来源未核实",
+    "links": [],
+    "name": "全国大学生新媒体创意大赛",
+    "id": 65,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.siemenscup-cimc.org.cn/joinflow/index",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“西门子杯”中国智能制造挑战赛",
+    "id": 66,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea07120b-1f01-449d-a7cc-c5b515b7cf90",
+        "label": "校内资料"
+      }
+    ],
+    "name": "百度之星·程序设计大赛",
+    "id": 67,
+    "note": ""
+  },
+  {
+    "status": "公开来源未核实",
+    "links": [],
+    "name": "大学生新一代信息通信科技大赛",
+    "id": 68,
+    "note": ""
+  },
+  {
+    "status": "本届校内；按赛道",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0a130a-3918-476f-a6e6-968839a2b35d",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://e.huawei.com/cn/talent/ict-academy/#/ict-contest?compId=85132018",
+        "label": "公开来源"
+      }
+    ],
+    "name": "华为ICT大赛",
+    "id": 69,
+    "note": "创新、编程、精英赛按云大公告到 11/30；其他赛项已截止或教师限定。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://univ.ciciec.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生集成电路创新创业大赛",
+    "id": 70,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://due.xjtu.edu.cn/info/1172/9851.htm",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生计算机系统能力大赛",
+    "id": 71,
+    "note": "已找到 2026 各赛道官方入口线索；云大日期另核。"
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://www.socchina.net/wx/inform?value=3",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生嵌入式芯片与系统设计竞赛",
+    "id": 72,
+    "note": "组委会公告入口；本届各赛道及云大日期待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4209.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国大学生计算机设计大赛",
+    "id": 73,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4190.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国高校计算机大赛-团体程序设计天梯赛",
+    "id": 74,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.robotac.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生机器人大赛—RoboTac",
+    "id": 75,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://iot.sjtu.edu.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生物联网设计竞赛",
+    "id": 76,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4375.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国医药院校药学/中药学专业大学生实验技能展示活动",
+    "id": 77,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4182.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.jcyxds.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生医学创新大赛暨“一带一路”国际竞赛",
+    "id": 78,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://www.cahe.edu.cn/site/term/906.html",
+        "label": "公开来源"
+      }
+    ],
+    "name": "两岸新锐设计竞赛·华灿奖",
+    "id": 79,
+    "note": "2026 专题入口；云大校内截止及正式提交要求须另核。"
+  },
+  {
+    "status": "本届官网有更新；赛道待核",
+    "links": [
+      {
+        "url": "https://milan-aap.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "米兰设计周-中国高校设计学科师生优秀作品展",
+    "id": 80,
+    "note": "第十一届官网显示投稿通道已开放；每个专项分别核实，勿套用首页单个命题日期。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.zjideas.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生花园设计建造竞赛",
+    "id": 81,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.ncda.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "未来设计师·全国高校数字艺术设计大赛",
+    "id": 82,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.oda.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "东方设计奖·全国高校创新设计大赛",
+    "id": 83,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://contest.gisera.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国高校GIS应用技能大赛",
+    "id": 84,
+    "note": "赛事主页线索；正文未稳定取得，本届云大日期待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4240.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生文化旅游与会展竞赛",
+    "id": 85,
+    "note": ""
+  },
+  {
+    "status": "下届线索；校内待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4193.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://ssyth.cubec.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国高校商业精英挑战赛—会计与商业管理案例竞赛",
+    "id": 86,
+    "note": "已找到其他高校 2027 届公告及赛事管理平台；云大本届通知待核。"
+  },
+  {
+    "status": "下届线索；校内待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4174.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://ssyth.cubec.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国高校商业精英挑战赛—品牌策划竞赛",
+    "id": 87,
+    "note": "已找到其他高校 2027 届公告及赛事管理平台；云大本届通知待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/e903130a-3905-4743-8c1c-ba719493acc3",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国供应链大赛",
+    "id": 88,
+    "note": "2025 云大公告索引线索；新届待核。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.ynu.edu.cn/info/1428/39502.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生化学实验竞赛",
+    "id": 89,
+    "note": "云大链接为赛事报道，不作为报名日期来源。"
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://gxbsxs.glodonedu.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "国际高校BIM毕业设计创新大赛",
+    "id": 90,
+    "note": "第 13 届官网已出现；高校统一报名及云大本届日期待核。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.ccen.com.cn/info/1150/5937.htm",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国数字建筑创新应用大赛",
+    "id": 91,
+    "note": ""
+  },
+  {
+    "status": "下届线索；校内待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4357.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://ssyth.cubec.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国高校商业精英挑战赛—国际贸易竞赛",
+    "id": 92,
+    "note": "2027 业务模拟赛道已见外校官方启动通知；云大日期及其他赛道另查。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4179.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "码蹄杯全国大学生程序设计大赛",
+    "id": 93,
+    "note": ""
+  },
+  {
+    "status": "本届校内；仅已报名",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4389.htm",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.mooctest.org/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生软件测试大赛",
+    "id": 94,
+    "note": "报名 10/30 已结束；专项初赛到 11/13，传统赛项省赛 11/14–15。"
+  },
+  {
+    "status": "本届官网；按赛道",
+    "links": [
+      {
+        "url": "https://www.ncccu.org.cn/index/Index/index.html?pid=218246",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国高校计算机能力挑战赛",
+    "id": 95,
+    "note": "人工智能 11/13 报名且交作品；数字媒体 11/19；Office／程序设计 11/25；云南/云大流程仍核。"
+  },
+  {
+    "status": "本届官网；校内待核",
+    "links": [
+      {
+        "url": "https://ds.3ddl.net/index.php?ctl=Informationlist&id=430&met=newsdetails",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国三维数字化创新设计大赛",
+    "id": 96,
+    "note": "开放赛项按组委会：2027-03-10 24:00 报名，03-22 24:00 交作品；云大参与范围待核。"
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.robotcontest.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国高校智能机器人创意大赛",
+    "id": 97,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea06190b-331e-43e3-83c6-5f9830248917",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.isclab.org.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生智能汽车竞赛",
+    "id": 98,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4233.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "“外教社·词达人杯”全国大学生英语词汇能力大赛",
+    "id": 99,
+    "note": ""
+  },
+  {
+    "status": "公开来源未核实",
+    "links": [],
+    "name": "“外教社杯”全国高校法语演讲比赛",
+    "id": 100,
+    "note": ""
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4180.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "全国大学生语言文字能力大赛",
+    "id": 101,
+    "note": ""
+  },
+  {
+    "status": "本届校内；软件类",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0b0b0f-0f36-4ba1-bb15-37116c2474d2",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://csp.ccf.org.cn/csp/show.action?_ack=1&code=exam_plan_seach",
+        "label": "公开来源"
+      }
+    ],
+    "name": "蓝桥杯全国大学生软件和信息技术大赛",
+    "id": 102,
+    "note": "12/01–12/18 省赛报名；先核 CSP 资格。电子类、视觉艺术等不能套用这份通知。"
+  },
+  {
+    "status": "本届校内；细项待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0b0b0f-1901-4e18-8c7f-b9aba69b67b8",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.boxuegu.com/matchTrack/",
+        "label": "传智杯官方赛道与报名日期"
+      }
+    ],
+    "name": "全国大学生计算机应用能力与数字素养大赛",
+    "aliases": ["传智杯"],
+    "id": 103,
+    "note": "传智杯各赛项分别列出官网报名期限，截止时刻、云大选拔及校内期限待核。信息技术基础赛道的 2027 年 4 月 30 日为初赛窗口结束。"
+  },
+  {
+    "status": "本届全国；校内待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/e90c030b-3a01-4282-b021-f660ace61f3b",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.pses.com.cn/home/announcements",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生软件创新大赛",
+    "id": 104,
+    "note": "第二十届报名与初赛作品同日截止：2027-01-15 18:00；下列云大链接是往届公告索引。"
+  },
+  {
+    "status": "本届已结束",
+    "links": [
+      {
+        "url": "https://www.h3c.com/cn/d_202611/2973583_30008_0.htm",
+        "label": "公开来源"
+      }
+    ],
+    "name": "新华三杯全国大学生数字技术大赛",
+    "id": 105,
+    "note": "第十五届已结束，以新华三集团赛事回顾为证。"
+  },
+  {
+    "status": "有公开来源；云大日期待核",
+    "links": [
+      {
+        "url": "https://www.sport.gov.cn/hgzx/n15154/c29850998/content.html",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国国际飞行器设计挑战赛",
+    "id": 106,
+    "note": "2026 总决赛已于 10 月举办；不能推成下一届报名日期。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea061010-380a-48a0-9716-a876055ceaec",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.zjideas.com/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "“中装杯”全国大学生环境设计大赛",
+    "id": 107,
+    "note": ""
+  },
+  {
+    "status": "有公开来源；本届日期待核",
+    "links": [
+      {
+        "url": "https://www.ktkda.cn/",
+        "label": "公开来源"
+      }
+    ],
+    "name": "KTK设计奖·全球华人设计比赛",
+    "id": 108,
+    "note": ""
+  },
+  {
+    "status": "本届云南赛区；已截报",
+    "links": [
+      {
+        "url": "https://www.cmit.cn/html/tongzhigonggao/show-144-45856-1.html",
+        "label": "公开来源"
+      }
+    ],
+    "name": "全国大学生数字媒体科技作品及创意竞赛",
+    "id": 109,
+    "note": "云南赛区 10/23 23:59 截止，已报名同学跟进选拔与晋级，不再提示报名。"
+  },
+  {
+    "status": "本届官网；秋季征集",
+    "links": [
+      {
+        "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/e9031f0e-3639-450a-ac06-09184e0acecd",
+        "label": "校内资料"
+      },
+      {
+        "url": "https://www.admen.cn/content/49537",
+        "label": "公开来源"
+      }
+    ],
+    "name": "中国大学生广告艺术节学院奖",
+    "id": 110,
+    "note": "秋季征集 11/20 17:00 截稿；校内转交通知未核实；下列云大链接为往届公告索引。"
+  },
+  {
+    "status": "有校内来源；新报名待核",
+    "links": [
+      {
+        "url": "https://www.jwc.ynu.edu.cn/info/1009/4265.htm",
+        "label": "校内资料"
+      }
+    ],
+    "name": "中国好创意暨全国数字艺术设计大赛",
+    "id": 111,
+    "note": ""
+  }
+]

@@ -1,0 +1,219 @@
+{
+  "checked": "2026-11-12",
+  "series": [
+    {
+      "id":"103-boxuegu-10035","race":103,"short":"传智杯 · 程序设计挑战赛","edition":"2026 · 第九届传智杯","track":"程序设计挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"程序设计算法题。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10035","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10035","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10036","race":103,"short":"传智杯 · AIoT嵌入式系统创新大赛","edition":"2026 · 第九届传智杯","track":"AIoT嵌入式系统创新大赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"围绕嵌入式系统和端侧 AI 开发应用。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10036","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10036","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10037","race":103,"short":"传智杯 · AI WEB网页开发挑战赛","edition":"2026 · 第九届传智杯","track":"AI WEB网页开发挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"开发融入 AI 能力的网页应用。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10037","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10037","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10038","race":103,"short":"传智杯 · AI微信小程序开发挑战赛","edition":"2026 · 第九届传智杯","track":"AI微信小程序开发挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"开发微信小程序。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10038","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10038","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10039","race":103,"short":"传智杯 · AI创新应用挑战赛","edition":"2026 · 第九届传智杯","track":"AI创新应用挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"使用 AI 辅助开发应用。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10039","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10039","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10040","race":103,"short":"传智杯 · AI大模型创新应用挑战赛","edition":"2026 · 第九届传智杯","track":"AI大模型创新应用挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"围绕大模型开发应用。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10040","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10040","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10041","race":103,"short":"传智杯 · AI赋能·智能测试创新挑战赛","edition":"2026 · 第九届传智杯","track":"AI赋能·智能测试创新挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"围绕 AI 应用进行智能测试。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10041","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10041","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10042","race":103,"short":"传智杯 · HarmonyOS Codelabs挑战赛","edition":"2026 · 第九届传智杯","track":"HarmonyOS Codelabs挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"开发鸿蒙原生应用。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10042","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10042","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10044","race":103,"short":"传智杯 · AIGC 多维设计创新挑战赛","edition":"2026 · 第九届传智杯","track":"AIGC 多维设计创新挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"赛道不限专业。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"围绕生态、科技或人文方向进行多维设计。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10044","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10044","nodes":[["apply","2026-11-23","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10045","race":103,"short":"传智杯 · AIGC 视觉海报创意设计挑战赛","edition":"2026 · 第九届传智杯","track":"AIGC 视觉海报创意设计挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"使用 AIGC 创作视觉海报。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10045","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10045","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10046","race":103,"short":"传智杯 · AIGC 数字插画创作设计挑战赛","edition":"2026 · 第九届传智杯","track":"AIGC 数字插画创作设计挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"使用 AI 辅助创作数字插画。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10046","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10046","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10047","race":103,"short":"传智杯 · AIGC 漫剧视觉叙事设计挑战赛","edition":"2026 · 第九届传智杯","track":"AIGC 漫剧视觉叙事设计挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"使用 AIGC 创作动态漫剧。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10047","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10047","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10048","race":103,"short":"传智杯 · 具身智能无人车虚实融合挑战赛","edition":"2026 · 第九届传智杯","track":"具身智能无人车虚实融合挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"围绕无人车和虚实融合平台完成赛题。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10048","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10048","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10049","race":103,"short":"传智杯 · WPS智能办公能力挑战赛","edition":"2026 · 第九届传智杯","track":"WPS智能办公能力挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"个人赛。导师要求待核。","materials":"使用 WPS Office 及其 AI 功能完成赛题。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10049","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10049","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id":"103-boxuegu-10050","race":103,"short":"传智杯 · 具身智能机器人挑战赛","edition":"2026 · 第九届传智杯","track":"具身智能机器人挑战赛","scope":"赛道官网 · 云大校内期限待核","eligibility":"具体赛项资格待核。云大选拔要求待核。","team":"团队赛。人数和导师要求待核。","materials":"围绕养老陪护开发机器人应用。报名材料、提交格式和交件期限待核。","url":"https://www.boxuegu.com/matchTrack/detail/?id=10050","entry":"https://www.boxuegu.com/matchTrack/detail/?id=10050","nodes":[["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id": "103-aigc-heritage", "race": 103, "short": "传智杯 · AIGC 非遗设计", "edition": "2026 · 第九届传智杯", "track": "AIGC 传统非遗创新设计挑战赛", "scope": "赛道官网 · 云大校内期限待核",
+      "eligibility": "赛道不限专业，软件工程符合专业条件。具体学籍条件和云大选拔要求待核。", "team": "团队赛。队伍人数和导师要求待核。", "materials": "围绕传统非遗进行 AIGC 视觉创作，可做插画、纹样或文创视觉。报名时是否须提交作品、材料格式和提交截止待核。",
+      "url": "https://www.boxuegu.com/matchTrack/detail/?id=10043", "entry": "https://www.boxuegu.com/matchTrack/detail/?id=10043",
+      "nodes": [["apply","2026-11-18","赛道官网报名截止","deadline"]]
+    },
+    {
+      "id": "95-ai", "race": 95, "short": "计挑赛 · AI", "edition": "2026 · 第八届", "track": "人工智能挑战赛", "scope": "全国官网 · 云大待核",
+      "eligibility": "云大是否另设登记、赛项资格尚未核实。", "team": "组队人数、导师要求尚未核实。", "materials": "报名与作品提交同日截止。赛事总览未列具体时刻。",
+      "url": "https://www.ncccu.org.cn/index/Index/index.html?pid=218246",
+      "nodes": [["apply","2026-11-13","报名并交作品","deadline"]]
+    },
+    {
+      "id": "95-media", "race": 95, "short": "计挑赛 · 数字媒体", "edition": "2026 · 第八届", "track": "数字媒体创新设计赛", "scope": "全国官网 · 云大待核",
+      "eligibility": "云大另行登记与赛项资格尚未核实。", "team": "组队人数、导师要求尚未核实。", "materials": "是否须在报名时提交作品尚未核实。",
+      "url": "https://www.ncccu.org.cn/index/Index/index.html?pid=218246",
+      "nodes": [["apply","2026-11-19","报名截止","deadline"]]
+    },
+    {
+      "id": "95-office", "race": 95, "short": "计挑赛 · Office", "edition": "2026 · 第八届", "track": "Office 高级应用赛", "scope": "全国官网 · 云大待核",
+      "eligibility": "报名资格以赛项规程为准，云大另行登记待核实。", "team": "人数和导师以赛项规程为准。", "materials": "模拟赛预约与正式报名是两个入口。",
+      "url": "https://www.ncccu.org.cn/index/Index/index.html?pid=218246",
+      "nodes": [["mock","2026-11-13","模拟赛预约（可选）","optional","15:00"],["apply","2026-11-25","报名截止","deadline"]]
+    },
+    {
+      "id": "95-code", "race": 95, "short": "计挑赛 · 程序设计", "edition": "2026 · 第八届", "track": "程序设计挑战赛", "scope": "全国官网 · 云大待核",
+      "eligibility": "报名资格以赛项规程为准，云大另行登记待核实。", "team": "人数和导师以赛项规程为准。", "materials": "模拟赛预约与正式报名是两个入口。",
+      "url": "https://www.ncccu.org.cn/index/Index/index.html?pid=218246",
+      "nodes": [["mock","2026-11-13","模拟赛预约（可选）","optional","15:00"],["apply","2026-11-25","报名截止","deadline"]]
+    },
+    {
+      "id": "102-software", "race": 102, "short": "蓝桥杯 · 软件类", "edition": "2027 · 第十八届", "track": "软件类", "scope": "云大通知",
+      "eligibility": "本科生报大学 A 组。近一年 CSP 最好成绩达到 150 分，或已有蓝桥杯等程序设计竞赛省级以上奖励，视为通过校级选拔。", "team": "个人赛；导师要求未核实。", "materials": "校级选拔资格依据 CSP 成绩或往届获奖。本次 CSP 校内名额和成绩公布时间尚未核实。校内 QQ 群 740808016。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0b0b0f-0f36-4ba1-bb15-37116c2474d2",
+      "links": [{"label":"CCF CSP 日程","url":"https://csp.ccf.org.cn/csp/show.action?_ack=1&code=exam_plan_seach"}],
+      "nodes": [["csp-open","2026-11-16","CSP 开始报名","open"],["open","2026-12-01","省赛报名开放","open"],["csp-exam","2026-12-13","CSP 认证（视资格需要）","optional","13:30"],["apply","2026-12-18","省赛报名截止","deadline"]]
+    },
+    {
+      "id": "21-2027", "race": 21, "short": "能源经济赛", "edition": "第十三届", "track": "本科生组", "scope": "云大通知",
+      "eligibility": "设本科生组。队伍中有研究生则归研究生组。", "team": "1–4 名学生，指定 1 名报名联系人；可有 0–2 名导师。", "materials": "先注册并取得作品编号，再上传作品全文。可选论文、调研报告或创新创业作品；作品匿名，全员签参赛承诺书。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0b0211-122f-43bd-86f1-d4087b1f4441", "entry": "https://energy.qibebt.ac.cn/eneco/contribution/",
+      "nodes": [["open","2026-11-17","开始报名","open"],["apply","2026-12-16","报名截止","deadline"],["submit-open","2027-02-22","开始交作品","open",null,true],["submit","2027-03-13","作品截止","deadline",null,true],["final","2027-05-22","全国总决赛开始","competition",null,true,2],["final-end","2027-05-23","全国总决赛结束","competition",null,true,2]]
+    },
+    {
+      "id": "110-autumn", "race": 110, "short": "学院奖 · 秋季", "edition": "2026 秋季", "track": "秋季征集", "scope": "赛事官网 · 云大待核",
+      "eligibility": "按官方命题和组别参赛。云大是否另有登记未核实。", "team": "可多人合创：全员先注册，任一成员上传；导师信息截止后不能修改。", "materials": "按命题规格提交作品，无须邮寄，免报名费。使用 AI 须申报工具、环节和过程材料。",
+      "url": "https://www.admen.cn/content/49537", "entry": "https://xyj.5iidea.com/",
+      "nodes": [["apply","2026-11-20","报名与截稿","deadline","17:00"]]
+    },
+    {
+      "id": "80-jieqi", "race": 80, "short": "米兰设计周 · 二十四节气", "edition": "2027 · 第十一届", "track": "二十四节气文化作品设计大赛", "scope": "赛事官网 · 云大待核",
+      "eligibility": "官网此日期仅适用于二十四节气专题。云大校内登记尚未核实。", "team": "专题组队及导师要求尚未核实。", "materials": "线上投稿；作品规格按该专题命题文件。",
+      "url": "https://milan-aap.org.cn/",
+      "nodes": [["apply","2026-12-31","专题线上投稿截止","deadline"]]
+    },
+    {
+      "id": "80-liwu", "race": 80, "short": "米兰设计周 · 外事礼品", "edition": "2027 · 第十一届", "track": "农业农村外事礼品设计专题赛", "scope": "赛事官网 · 云大待核",
+      "eligibility": "官网此日期仅适用于农业农村外事礼品专题。云大校内登记尚未核实。", "team": "专题组队及导师要求尚未核实。", "materials": "线上投稿；作品规格按该专题命题文件。",
+      "url": "https://milan-aap.org.cn/",
+      "nodes": [["apply","2027-01-20","专题线上投稿截止","deadline"]]
+    },
+    {
+      "id": "80-wenwu", "race": 80, "short": "米兰设计周 · 数智融境", "edition": "2027 · 第十一届", "track": "数智融境，风物新语", "scope": "赛事官网 · 云大待核",
+      "eligibility": "官网此日期仅适用于数智融境专题。云大校内登记尚未核实。", "team": "专题组队及导师要求尚未核实。", "materials": "线上投稿；作品规格按该专题命题文件。",
+      "url": "https://milan-aap.org.cn/",
+      "nodes": [["apply","2027-01-31","专题线上投稿截止","deadline"]]
+    },
+    {
+      "id": "80-wenmai", "race": 80, "short": "米兰设计周 · 在地文脉", "edition": "2027 · 第十一届", "track": "在地文脉中华传统文化创新设计大赛", "scope": "赛事官网 · 云大待核",
+      "eligibility": "官网此日期仅适用于在地文脉专题。云大校内登记尚未核实。", "team": "专题组队及导师要求尚未核实。", "materials": "线上投稿；作品规格按该专题命题文件。",
+      "url": "https://milan-aap.org.cn/",
+      "nodes": [["apply","2027-02-04","专题线上投稿截止","deadline"]]
+    },
+    {
+      "id": "29-keyun", "race": 29, "short": "科云杯 · 本科组", "edition": "2026 · 第十一届", "track": "本科生组", "scope": "云大通知",
+      "enrollmentLabel": "已获后续参赛资格",
+      "eligibility": "云大全日制在籍本科生，不限专业，不跨校组队。", "team": "4 名学生，1–2 名导师。", "materials": "校内报名表见公告附件；赛项包括业财税信息处理和智能化财务应用。校内 QQ 群 903932063。",
+      "url": "https://www.jwc.ynu.edu.cn/info/1009/4367.htm", "entry": "http://match.xmkeyun.com.cn",
+      "nodes": [["apply","2026-09-30","校内报名截止","deadline"],["region","2026-11-21","本科组省级网络选拔","competition",null,true,2],["final","2026-12-19","本科组全国总决赛","competition",null,true,3]]
+    },
+    {
+      "id": "41-fst", "race": 41, "short": "福思特杯 · 本科组", "edition": "2026 · 第九届", "track": "本科生组", "scope": "云大通知",
+      "enrollmentLabel": "已获后续参赛资格",
+      "eligibility": "云大全日制在籍本科生可报本科组，不限专业年级。", "team": "同校 2 名学生，可配 2 名本校专任导师。", "materials": "校内报名表、题型与考核范围见公告附件。云大 QQ 群 1125559013。",
+      "stageMaterials": {"3":"比赛地点为南京审计大学浦口校区。报到和赛务安排由组委会另行通知。"},
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea091112-3226-4d53-8b0c-0bb95325a7b9",
+      "nodes": [["open","2026-09-21","校内报名开放","open"],["apply","2026-09-27","校内报名截止","deadline"],["school","2026-10-11","校内选拔","competition","09:30",true],["online","2026-10-31","全国线上复赛","competition",null,true,2],["final","2026-11-28","全国线下总决赛","competition",null,true,3]]
+    },
+    {
+      "id": "10-2027", "race": 10, "short": "化学实验创新", "edition": "第六届 · 云大预选", "track": "校内选拔", "scope": "云大通知",
+      "eligibility": "云大全日制本科在校生。至少 1 人为化学专业，大四不能当队长；导师须为队伍所在学院的在编教师。", "team": "新创、改进、科普：3 人、1–2 名导师；数智化：3–5 人、1–3 名导师。", "materials": "报名材料为参赛回执；作品为实验论文和不超过 8 分钟的视频，模板见公告附件。公告交件年份有冲突，校内 QQ 群 853267462。",
+      "url": "https://www.jwc.ynu.edu.cn/info/1009/4382.htm", "entry": "https://v.wjx.cn/vm/rOMSHEy.aspx",
+      "nodes": [["apply","2026-11-30","校内回执截止","deadline"]]
+    },
+    {
+      "id": "69-innov", "race": 69, "short": "华为 ICT · 创新", "edition": "2026–2027 · 第十一届", "track": "创新赛", "scope": "云大通知",
+      "eligibility": "普通高校在校生，同校组队。", "team": "3 名学生 + 1 名指导教师。", "materials": "官网注册、实名认证，按创新赛题目准备方案和作品。群号 838679326。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0a130a-3918-476f-a6e6-968839a2b35d", "entry": "https://e.huawei.com/cn/talent/ict-academy/#/ict-contest?compId=85132018",
+      "nodes": [["apply","2026-11-30","报名截止","deadline"]]
+    },
+    {
+      "id": "69-code", "race": 69, "short": "华为 ICT · 编程", "edition": "2026–2027 · 第十一届", "track": "编程赛", "scope": "云大通知",
+      "eligibility": "普通高校在校生，同校组队。", "team": "3 名学生 + 1 名指导教师。", "materials": "官网注册、实名认证；赛项使用仓颉语言，提交要求查看对应赛项。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0a130a-3918-476f-a6e6-968839a2b35d", "entry": "https://e.huawei.com/cn/talent/ict-academy/#/ict-contest?compId=85132018",
+      "nodes": [["apply","2026-11-30","报名截止","deadline"]]
+    },
+    {
+      "id": "69-elite", "race": 69, "short": "华为 ICT · 精英", "edition": "2026–2027 · 第十一届", "track": "精英赛", "scope": "云大通知",
+      "eligibility": "全日制本科及以上在读，主要面向 2028 届。", "team": "先个人报名，通过筛选后同校 4 人组队并配 1 名导师。", "materials": "官网注册、实名认证，个人报名后等资格筛选结果。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0a130a-3918-476f-a6e6-968839a2b35d", "entry": "https://e.huawei.com/cn/talent/ict-academy/#/ict-contest?compId=85132018",
+      "nodes": [["apply","2026-11-30","个人报名截止","deadline"]]
+    },
+    {
+      "id": "14-undergrad", "race": 14, "short": "市场调查大赛", "edition": "第十七届", "track": "普通本科组", "scope": "云大通知",
+      "eligibility": "全日制本科生，专业不限；知识赛通过后方可参加实践赛。", "team": "鼓励跨学院组队；人数和导师以附件为准。", "materials": "普通本科组已截报。已报名同学完成知识赛；实践赛校赛具体日期另行通知。云大本科生 QQ 群 628623167。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea0a0a09-3900-448c-9608-6f0c395d1b33",
+      "nodes": [["apply","2026-10-31","本科组报名截止","deadline"],["quiz","2026-11-20","本科组知识赛结束","deadline",null,true]]
+    },
+    {
+      "id": "15-2026", "race": 15, "short": "全国数学竞赛", "edition": "2026 · 第十八届", "track": "初赛", "scope": "云大通知",
+      "eligibility": "限已报名同学参赛；报考组别按专业条件区分。", "team": "个人赛。", "materials": "初赛 09:00–11:30，组别、考场及准考安排见云大通知。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea09080c-290b-461f-972a-fd9a28643c3f",
+      "nodes": [["prelim","2026-11-14","初赛 · 仅已报名","competition","09:00",true]]
+    },
+    {
+      "id": "94-ai", "race": 94, "short": "软件测试 · AI 专项", "edition": "2026 · 第十一届", "track": "微信小微 AI 助手评测", "scope": "云大通知",
+      "eligibility": "云大在校学生可报名；本届报名已截止。", "team": "个人赛，每人 1 名指导教师。", "materials": "初赛按专项规程体验产品并提交评测材料，须以专项赛系统为准。",
+      "url": "https://jwc.ynu.edu.cn/info/1009/4389.htm",
+      "nodes": [["apply","2026-10-30","报名截止","deadline","24:00"],["prelim","2026-11-13","专项初赛结束","competition",null,true],["final","2026-12-05","全国总决赛","competition",null,true,2]]
+    },
+    {
+      "id": "94-traditional", "race": 94, "short": "软件测试 · 传统赛项", "edition": "2026 · 第十一届", "track": "开发者／Web／嵌入式", "scope": "云大通知",
+      "eligibility": "本科生参加个人赛。", "team": "每人 1 名指导教师。", "materials": "校内登记与赛事官网报名是两个环节。",
+      "stageMaterials": {"1":"省赛 11/14–15；具体时段和安排按赛项区分。","2":"全国总决赛赛项分场，详见公告。"},
+      "url": "https://jwc.ynu.edu.cn/info/1009/4389.htm",
+      "nodes": [["apply","2026-10-30","报名截止","deadline","24:00"],["region","2026-11-14","省赛开始","competition",null,true],["final","2026-12-05","全国总决赛","competition",null,true,2]]
+    },
+    {
+      "id": "13-science", "race": 13, "short": "生命科学 · 科学探究", "edition": "第十二届", "track": "科学探究类", "scope": "云大通知",
+      "eligibility": "全日制在校本专科生，参赛资格由学校确认；每人本届限一队。", "team": "不超过 5 名学生，须有 1–2 名导师。", "materials": "依次提交综述、设计、记录、论文和承诺书。云大统一缴费有 3/20 前的条件；第一导师还须另行确认材料。",
+      "url": "https://xkjs.ynu.edu.cn/XKJS/YNU/NoticeBulletin/Detail/ea091d09-0736-421a-b07e-59dfa56d774b", "entry": "https://culsc.cn/",
+      "nodes": [["apply","2027-01-15","网上报名截止","deadline","24:00"],["outline","2027-01-31","综述与设计截止","deadline","24:00",true],["school-fee","2027-03-20","学校统一缴费条件","optional",null,true],["fee","2027-03-31","缴费及凭证截止","deadline","24:00",true],["submit","2027-05-31","作品及成员确认截止","deadline","24:00",true],["confirm","2027-06-03","第一导师确认截止","deadline","24:00",true]]
+    },
+    {
+      "id": "104-2027", "race": 104, "short": "软件创新大赛", "edition": "第二十届", "track": "区域赛初赛", "scope": "全国通知 · 云大待核",
+      "eligibility": "在籍学生；可跨专业、跨校组队，参赛学校按队长所属院校。", "team": "最多 4 名学生、最多 2 名导师。", "materials": "报名同时提交完整软件作品、团队参赛证明和参赛声明。不收报名费，云大是否另行登记尚未核实。",
+      "url": "https://se.xjtu.edu.cn/info/1100/4080.htm", "entry": "https://www.swcontest.com.cn/",
+      "nodes": [["open","2026-10-30","开放报名","open"],["apply","2027-01-15","报名及初赛作品截止","deadline","18:00"]]
+    },
+    {
+      "id": "30-2027", "race": 30, "short": "电子商务三创赛", "edition": "第十七届", "track": "团队注册", "scope": "组委会公告 · 云大校内期限待核",
+      "eligibility": "普通高校全日制在校专科生、本科生和研究生，专业不限。需经学校审核。", "team": "3–5 名学生，其中 1 名队长。高校导师、企业导师各可 0–2 名。", "materials": "全员注册，学生完成规则测试，队长组队后提交审核。云大备案和作品提交安排待核。",
+      "url": "https://sanchuang-bodao.oss-cn-hangzhou.aliyuncs.com/system/2026-11-03/2117506872721129472_20261101%20%20%20%E7%AC%AC%E5%8D%81%E4%B8%83%E5%B1%8A%E4%B8%89%E5%88%9B%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.pdf",
+      "entry": "https://www.3chuang.net/?appinstall=0",
+      "watch": "https://www.3chuang.net/?appinstall=0",
+      "nodes": [["open","2026-11-01","开放团队注册","open"],["apply","2027-01-20","官网团队报名截止","deadline"]]
+    },
+    {
+      "id": "96-2027", "race": 96, "short": "三维数字化 · 精英联赛", "edition": "2026–2027 · 19 周年", "track": "开放赛项", "scope": "组委会 · 云大待核",
+      "eligibility": "本科生组参赛条件见赛项规则；云大认定范围及校内安排尚未核实。", "team": "组队人数、导师要求尚未核实。", "materials": "报名入口为 3D 大赛微信小程序；作品包括三维模型、设计说明与展示素材。",
+      "url": "https://ds.3ddl.net/index.php?ctl=Informationlist&id=430&met=newsdetails",
+      "nodes": [["apply","2027-03-10","开放赛项报名截止","deadline","24:00"],["submit","2027-03-22","初赛作品截止","deadline","24:00",true]]
+    },
+    {
+      "id": "109-yn", "race": 109, "short": "数字媒体科技竞赛", "edition": "2026 · 第十四届", "track": "云南赛区", "scope": "云南赛区通知",
+      "eligibility": "云南赛区，本届报名与作品提交已截止。", "team": "按对应赛项规程核实。", "materials": "参赛作品须送审、承诺书按要求盖章，专家评审材料需匿名。",
+      "url": "https://www.cmit.cn/html/tongzhigonggao/show-144-45856-1.html",
+      "nodes": [["apply","2026-10-23","云南赛区报名送审截止","deadline","23:59"]]
+    }
+  ]
+}

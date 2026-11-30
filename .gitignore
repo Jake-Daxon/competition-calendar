@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/*.sqlite3*
+data/*.log
+data/reminders.enabled
+data/oss-tools/
+.env
+.env.*
+!.env.example
+.ynu-calendar-oss
+.ynu-calendar-feedback.json
+*.pem
+*.key
+*.pfx
